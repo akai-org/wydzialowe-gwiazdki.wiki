@@ -1,1 +1,2 @@
-Welcome to the wydzialowe-gwiazdki wiki!
+Projekt wydziałowe gwiazdki
+Ściąga z gita
